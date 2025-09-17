@@ -1,0 +1,513 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400&family=Roboto:wght@300&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+body{
+    
+}
+
+/* header/nav-bar */
+/* top bar */
+.sony-bar{
+    text-align: right;
+    background-color: #000;
+    height: 5vh;
+}
+.bar-rap{
+    padding: 7px;
+}
+.sony-bar a{
+    text-decoration: none;
+    color: white;
+    font-family: roboto;
+}
+.sony-bar span{
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* navigation bar */
+.navi{
+    height: 10vh;
+    width: 100%;
+    background-color: aliceblue;
+    /* margin: auto; */
+    /* position: sticky;
+    top: 0; */
+    margin-bottom: 30px;
+    box-shadow: 0px 0px 0px 2px rgba(0,0,0,0.5), 
+    0px 2px 4px rgba(0,0,0,0.1),
+    0px 4px 8px rgba(0,0,0,0.3),
+    0px 8px 16px rgba(0,0,0,0.4);
+}
+.navirap{
+    width: 97%;
+    /* background-color: aquamarine; */
+    padding: 15px;
+    margin-left: 20px;
+}
+.navirap .logo{
+    position: absolute;
+}
+.navirap .logo img{
+    width: 35%; 
+    height: 15%;
+}
+.navi .navirap .play-menu{
+    /* float: right; */
+    width: 100%;
+}
+.navirap .play-menu ul{
+    text-align: center;
+    padding-top: 10px;
+}
+.navirap .play-menu ul li{
+    list-style: none;
+    display: inline;
+}
+.play-menu li a{
+    text-decoration: none;
+    color: rgb(75, 75, 75);
+    font-size: 19px;
+    font-weight: bold;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    transition: .4s ease-in-out;
+    font-family: roboto;
+}
+.play-menu li a:hover{
+    background-color: rgb(225, 225, 225);
+    border-radius: 20px;
+    box-shadow:inset 0px 2px 4px rgba(0,0,0,0.15), 
+              inset 0px 4px 8px rgba(0,0,0,0.15), 
+              inset 0px 8px 16px rgba(0,0,0,0.15);
+  transition: 0.2s;
+  transform: translateY(2px);
+}
+
+.navirap .others{
+    float: right;
+    padding: 8px;
+}
+.others button{
+    font-size: 18px;
+    font-weight: bold;
+    font-family: roboto;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #fff;
+    border: none;
+    background: #0070cc;
+    border-radius: 20px;
+}
+.others button:hover{
+    background-color: rgba(0,0,0,0.3);
+    transition: .4s;
+}
+.others i{
+    padding-left: 28px;
+}
+
+
+/* banner */
+.ban{
+    width: 100%;
+    height: 60vh;
+    background-image: url("about.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.banrap{
+    width: 100%;
+    height: 60vh;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+.banrap1{
+    width: 40%;
+    margin: auto;
+    text-align: center;
+    padding-top: 170px;
+}
+.banrap1 h2{
+    color: #fff;
+    font-size: 31px;
+    padding: 10px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    font-family: Poppins;
+}
+
+/* details */
+.details{
+    background-color: rgb(92, 91, 91);
+    margin-top: 6%;
+    width: 45%;
+    height: 68vh;
+    margin-left: 28%;
+}
+.details h2{
+    font-size: 31px;
+    padding: 3%;
+    font-family: poppins;
+}
+.details p{
+    padding: 3%;
+    font-size: 17px;
+    font-family: poppins;
+    color: #fff;
+}
+.details a{
+    text-decoration: none;
+    color: blue;
+}
+
+/* service */
+.service{
+    height: 80vh;
+    width: 100%;
+    margin-top: 25px;
+}
+.service h2{
+    text-align: center;
+    margin-bottom: 5%;
+    font-size: 33px;
+    font-family: poppins;
+    font-weight: 300;
+}
+.service1{
+    width: 90%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    grid-column-gap: 5%;
+    margin-left: 5%;
+}
+.service1 .box1{
+    height: 60vh;
+    background-color: rgb(219, 213, 213);
+    border-radius: 20px;
+}
+.service1 .box1:hover{
+    box-shadow: 10px 12px 15px 11px grey;
+    transition: .4s ease-in-out;
+}
+.service1 .box1 img{
+    height: 135px;
+    width: 180px;
+    margin-top: -25px;
+}
+.service1 .box1 #p1{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px;
+    font-family: poppins;
+}
+.service1 .box1 #p2{
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    padding: 10px;
+    font-family: poppins;
+}
+
+/* main section */
+.main{
+    width: 100%;
+    height: 90vh;
+    background-image: url("playstation-studios.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mainrap{
+    width: 100%;
+    height: 50vh;
+    /* background-color: rgba(0, 0, 0, 0.3); */
+    /* box-shadow: inset 0px 0px 50px 0px #000; */
+}
+.mainrap1{
+    width: 80%;
+    height: 50vh;
+    margin: auto;
+    text-align: center;
+    padding-top: 38%;
+}
+.mainrap1 button{
+    /* margin-top: 70%; */
+    font-size: 17px;
+    padding: 6px;
+    border-radius: 20px;
+    border: none;
+    font-family: poppins;
+    font-weight: 600;
+    background-color: rgb(200, 198, 198);
+}
+
+.mainrap1 button:hover{
+    /* border: 3px solid rgb(255, 253, 253);
+    outline-style: solid;
+    outline-color: #fff; */
+    outline: 4px solid #fff;
+    /* opacity: 0.8; */
+    transition: .2s ease-in-out;
+}
+.mainrap1 p{
+    color: rgb(223, 219, 219);
+    font-size: 16px;
+    font-family: poppins;
+    margin-bottom: 10px;
+}
+
+/* career section */
+.career{
+    width: 100%;
+    height: 65vh;
+}
+.career h2{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-weight: 300;
+}
+.career p{
+    text-align: center;
+    /* margin-bottom: 1px; */
+    font-size: 15px;
+    font-weight: 300;
+    color: gray;
+}
+.careerap{
+    width: 80%;
+    height: 50vh;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-column-gap: 3%;
+    margin-left: 70px;
+}
+.careerap .car1 img{
+    margin-top: 20px;
+    width: 320px;
+    height: 230px;
+}
+.careerap .car1 img:hover{
+    transition: .3s ease-in-out;
+    box-shadow: 10px 12px 15px 11px grey;
+}
+
+/* contact us */
+.contact{
+    width: 100%;
+    height: 20vh;
+    /* margin-bottom: 30px; */
+}
+.contact h2{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 300;
+}
+
+/* help & support */
+.helpsupport{
+    width: 100%;
+    height: 30vh;
+}
+.helpsupport h3{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 300;
+}
+.helpsupport p{
+    text-align: center;
+    font-size: 15px;
+    font-weight: 300;
+    color: gray;
+}
+.helpsupport button{
+    margin-left: 47%;
+    padding: 8px;
+    font-size: 17px;
+    margin-top: 50px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(0,112,204);
+    color: #fff;
+}
+.helpsupport button:hover{
+    outline: 3px solid rgb(77, 161, 230);
+    transition: .2s ease-in-out;
+}
+
+/* social */
+.social{
+    width: 100%;
+    height: 40vh;
+}
+.social p{
+    text-align: center;
+    font-size: 25px;
+    text-transform: capitalize;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+.socialrap{
+    width: 60%;
+    height: 40vh;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    /* grid-column-gap: 2%; */
+    margin-left: 25%;
+}
+.socialrap .so1{
+    width: 20px;
+    /* margin-right: -50%; */
+}
+.socialrap .so1 img{
+    width: 120px;
+    height: 120px;
+    border-radius: 20px;
+    transition: transform;
+}
+.socialrap .so1 img:hover{
+    box-shadow: 3px 5px 12px 8px lightgrey;
+    transform: scale(0.9);
+    transition: .3s ease-in-out;
+}
+/* .socialrap .so1 img::before{
+    transition: .3s ease-in-out;
+} */
+
+/* regional offices */
+.region{
+    width: 100%;
+    height: 20vh;
+}
+.region h2{
+    text-align: center;
+    font-size: 27px;
+    font-weight: 300;
+}
+.region p{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 300;
+    color: gray;
+    padding-top: 8px;
+}
+
+.reg{
+    width: 100%;
+    height: 50vh;
+}
+.regrap{
+    width: 80%;
+    height: 30vh;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-column-gap: 10%;
+    margin-left: 10%;
+}
+.regrap .reg1{
+    background-color: rgb(218, 214, 214);
+    padding: 10%;
+}
+.regrap .reg1:hover{
+    box-shadow: 10px 12px 15px 11px grey;
+    transition: .3s;
+}
+.regrap #reg1box{
+    width: 170%;
+    margin-left: -35%;
+    padding: 20%;
+}
+.regrap .reg1 h2{
+    font-weight: 300;
+    padding-bottom: 12px;
+}
+.regrap .reg1 p{
+    font-weight: bold;
+    /* padding-bottom: 10px; */
+}
+.regrap .reg1 span{
+    font-weight: 300;
+    color: rgb(40, 40, 40);
+}
+
+
+/* footer */
+/* footer section */
+#footer{
+    width: 100%;
+    height: 60vh;
+    background-color: #003697;
+    margin-top: 2%;
+}
+.footrap{
+    width: 80%;
+}
+.logo1{
+    /* position: absolute; */
+    padding-left: 50%;
+}
+.logo1 img{
+    padding-left: 60px;
+    margin-right: 35px;
+    padding-top: 40px;
+}
+.logo1 i{
+    font-size: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: #fff;
+}
+.logo1 span{
+    color: #fff;
+    
+}
+
+/* foot-list */
+.foot-menu{
+    margin-top: 30px;
+    padding-left: 30%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.foot-menu ul{
+    list-style: none;
+}
+.foot-menu ul li{
+    line-height: 35px;
+    font-family: roboto;
+    font-weight: 600;
+}
+.foot-menu ul a{
+    color: #fff;
+    text-decoration: none;
+    
+}
+.foot-menu ul a:hover{
+    color: rgba(194, 194, 194, 0.495);
+}
+
+.copyright{
+    text-align: center;
+    color: #fff;
+    font-size: 17px;
+    padding-top: 40px;
+    
+}
+.copyright span{
+    padding-left: 25%;
+    font-family: roboto;
+    font-weight: 600;
+}

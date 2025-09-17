@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,400&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto",sans-serif;
+}
+
+/* top bar */
+.sony-bar{
+    text-align: right;
+    background-color: #000;
+    height: 5vh;
+}
+.bar-rap{
+    padding: 7px;
+}
+.sony-bar a{
+    text-decoration: none;
+    color: white;
+}
+.sony-bar span{
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* navigation bar */
+.navi{
+    height: 10vh;
+    width: 100%;
+    background-color: aliceblue;
+    /* margin: auto; */
+    position: sticky;
+    top: 0;
+    box-shadow: 0px 0px 0px 2px rgba(0,0,0,0.5), 
+    0px 2px 4px rgba(0,0,0,0.1),
+    0px 4px 8px rgba(0,0,0,0.3),
+    0px 8px 16px rgba(0,0,0,0.4);
+}
+.navirap{
+    width: 97%;
+    /* background-color: aquamarine; */
+    padding: 15px;
+    margin-left: 20px;
+   
+}
+.navirap .logo{
+    position: absolute;
+}
+.navirap .logo img{
+    width: 35%; 
+    height: 15%;
+}
+.navi .navirap .play-menu{
+    /* float: right; */
+    width: 100%;
+}
+.navirap .play-menu ul{
+    text-align: center;
+    padding-top: 10px;
+}
+.navirap .play-menu ul li{
+    list-style: none;
+    display: inline;
+}
+.play-menu li a{
+    text-decoration: none;
+    color: rgb(75, 75, 75);
+    font-size: 19px;
+    font-weight: 500;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    transition: .4s ease-in-out;
+}
+.play-menu li a:hover{
+    background-color: rgb(225, 225, 225);
+    border-radius: 20px;
+    box-shadow:inset 0px 2px 4px rgba(0,0,0,0.15), 
+              inset 0px 4px 8px rgba(0,0,0,0.15), 
+              inset 0px 8px 16px rgba(0,0,0,0.15);
+  transition: 0.2s;
+  transform: translateY(2px);
+}
+
+.navirap .others{
+    float: right;
+    padding: 8px;
+}
+.others button{
+    font-size: 18px;
+    font-weight: 500;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #fff;
+    border: none;
+    background: #0070cc;
+    border-radius: 20px;
+}
+.others button:hover{
+    background-color: rgba(0,0,0,0.3);
+    transition: .4s;
+}
+.others i{
+    padding-left: 28px;
+}
+
+/* margin */
+#margin{
+    margin: 50px;
+}
+/* sale */
+.sale{
+    width: 100%;
+    margin-top: 20px;
+}
+.sale h1{
+    font-weight: 300;
+    text-transform: uppercase;
+
+}
+
+/* sort */
+.sf{
+    float: right;
+    padding: 8px;
+    border-radius: 20px;
+}
+.sf i{
+    font-size: 20px;
+    color: #0070cc;
+}
+.sf h4{
+    display: inline;
+    font-weight: 400;
+    color: #0070cc;
+}
+.sf:hover{
+    background: rgba(235, 234, 234, 0.901);
+}
+
+/* games section 1*/
+.games{
+    width: 100%;
+    height: 40vh;
+    /* background-color: red; */
+    margin-top: 60px;
+}
+.gamesrap{
+    width: 80%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    grid-column-gap: 12px;
+    
+
+}
+.gamesrap .g1 img{
+    border-radius: 10px;
+    padding: 2px;
+    
+}
+.gamesrap .g1 img:hover{
+    color: rgba(44, 21, 21, 0.466);
+    border: 1px solid #0070cc;
+    outline-style:solid ;
+    outline-color:#0070cc ;
+    /* filter: drop-shadow(5px 15px 10px rgba(0,0,0,0.3)); */
+}
+.g1 a{
+    text-decoration: none;
+}
+
+.text{
+   margin-top: -15%;
+   margin-left: 8px;
+}
+.gamesrap .g1 .text p{
+    display: inline;
+    border: 1px solid white;
+    font-size: 10px;
+    font-weight: 500;
+    color: #fff;
+    background-color: rgba(0,0,0,0.3);
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-bottom: 2px;
+    
+}
+
+
+/* games section 2*/
+.games1{
+    width: 100%;
+    height: 40vh;
+    /* background-color: red; */
+    margin-top: 60px;
+}
+.gamesrap1{
+    width: 80%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    grid-column-gap: 12px;
+    
+}
+.gamesrap1 .g2 img{
+    border-radius: 10px;
+    padding: 2px;
+    
+}
+.gamesrap1 .g2 img:hover{
+    color: rgba(44, 21, 21, 0.466);
+    border: 1px solid #0070cc;
+    outline-style:solid ;
+    outline-color:#0070cc ;
+    /* filter: drop-shadow(5px 15px 10px rgba(0,0,0,0.3)); */
+}
+.g2 a{
+    text-decoration: none;
+}
+
+.text{
+   margin-top: -15%;
+   margin-left: 8px;
+}
+.text p{
+    display: inline;
+    border: 1px solid white;
+    font-size: 10px;
+    font-weight: 500;
+    color: #fff;
+    background-color: rgba(0,0,0,0.3);
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-bottom: 2px;
+    
+}
+
+
+/* games section 3*/
+.games2{
+    width: 100%;
+    height: 40vh;
+    /* background-color: red; */
+    margin-top: 60px;
+}
+.gamesrap2{
+    width: 80%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    grid-column-gap: 12px;
+    
+}
+.gamesrap2 .g3 img{
+    border-radius: 10px;
+    padding: 2px;
+    
+}
+.gamesrap2 .g3 img:hover{
+    color: rgba(44, 21, 21, 0.466);
+    border: 1px solid #0070cc;
+    outline-style:solid ;
+    outline-color:#0070cc ;
+    /* filter: drop-shadow(5px 15px 10px rgba(0,0,0,0.3)); */
+}
+.g3 a{
+    text-decoration: none;
+}
+
+.text{
+   margin-top: -15%;
+   margin-left: 8px;
+}
+.text p{
+    display: inline;
+    border: 1px solid white;
+    font-size: 10px;
+    font-weight: 500;
+    color: #fff;
+    background-color: rgba(0,0,0,0.3);
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-bottom: 2px;
+    
+}
+
+
+/* footer section */
+#footer{
+    width: 100%;
+    height: 60vh;
+    background-color: #003697;
+    margin-top: 10%;
+}
+.footrap{
+    width: 80%;
+}
+.logo1{
+    /* position: absolute; */
+    padding-left: 50%;
+}
+.logo1 img{
+    padding-left: 60px;
+    margin-right: 35px;
+    padding-top: 40px;
+}
+.logo1 i{
+    font-size: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: #fff;
+}
+.logo1 span{
+    color: #fff;
+    
+}
+
+/* foot-list */
+.foot-menu{
+    margin-top: 30px;
+    padding-left: 30%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.foot-menu ul{
+    list-style: none;
+}
+.foot-menu ul li{
+    line-height: 35px;
+}
+.foot-menu ul a{
+    color: #fff;
+    text-decoration: none;
+}
+.foot-menu ul a:hover{
+    color: rgba(194, 194, 194, 0.495);
+}
+
+.copyright{
+    text-align: center;
+    color: #fff;
+    font-size: 17px;
+    padding-top: 40px;
+}
+.copyright span{
+    padding-left: 25%;
+}
+
+
